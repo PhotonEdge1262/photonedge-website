@@ -41,8 +41,8 @@ var PhotonEdgeChatbot = (function() {
                 zh: '标准目录产品无最低起订量，单片起订。定制光学元件最低起订量通常为5-10片，具体取决于复杂度。'
             },
             'payment': {
-                en: 'We accept bank wire transfers (T/T), PayPal, and major credit cards. For established customers, net-30 payment terms may be available after credit approval.',
-                zh: '我们接受银行电汇(T/T)、PayPal和主要信用卡。老客户经信用审核后可提供NET-30账期。'
+                en: 'We accept bank wire transfer (T/T) as standard, plus PayPal and major credit cards for sample and small orders. Letter of credit (L/C) is available for large orders. Standard terms are 50% advance and 50% before shipment; for established customers, net-30 terms may be available after credit approval.',
+                zh: '我们标准接受电汇（T/T），样品及小额订单可使用 PayPal 和主要信用卡。大额订单可采用信用证（L/C）。标准付款条件为预付 50%、发货前付清余款 50%；长期合作客户经信用审核后可申请净 30 天账期。'
             },
             'shipping': {
                 en: 'We ship worldwide via DHL, FedEx, and UPS. Standard international delivery takes 3-7 business days. Import duties and taxes are the responsibility of the customer.',
@@ -53,8 +53,8 @@ var PhotonEdgeChatbot = (function() {
                 zh: '我们可提供样品用于_qualification测试，按标准价格计费，后续批量订单可抵扣样品费用。请联系销售团队了解详情。'
             },
             'custom': {
-                en: 'We specialize in custom precision optics. We can work from your drawings, specifications, or reverse engineer existing parts. Please share your requirements and our engineering team will provide a quote within 24-48 hours.',
-                zh: '我们专注于定制精密光学元件，可根据您的图纸、规格书或现有样品进行逆向工程。请提供需求，我们的工程团队将在24-48小时内报价。'
+                en: 'We specialize in custom precision optics. We can work from your drawings, specifications, or reverse engineer existing parts. Please share your requirements and our engineering team will provide a quote within 1-2 business days.',
+                zh: '我们专注于定制精密光学元件，可根据您的图纸、规格书或现有样品进行逆向工程。请提供需求，我们的工程团队将在1-2个工作日内报价。'
             },
             'coating': {
                 en: 'We offer AR coatings (VIS, NIR, SWIR, MWIR, LWIR), HR coatings, partial reflectors, broadband coatings, and laser line coatings. Custom coatings for specific wavelength ranges are available.',
@@ -65,8 +65,8 @@ var PhotonEdgeChatbot = (function() {
                 zh: '标准精度：面形质量40-20划痕 digs，面形精度λ/4 @ 633nm，偏心差< 3弧分。精密选项可达10-5划痕digs，λ/20面形精度。'
             },
             'certification': {
-                en: 'PhotonEdge is ISO 9001:2015 certified. We provide inspection reports including interferometer surface maps, spectrophotometer curves, and dimensional data. Certificates of Compliance (CoC) are provided with every shipment.',
-                zh: '恒鼎光通过ISO 9001:2015认证。我们提供干涉仪面形图、分光光度计曲线和尺寸检测数据等检验报告。每批货物附带合格证书(CoC)。'
+                en: 'PhotonEdge quality management processes are aligned with ISO 9001:2015. We provide inspection reports including interferometer surface maps, spectrophotometer curves, and dimensional data. Certificates of Compliance (CoC) are provided with every shipment.',
+                zh: '恒鼎光的质量管理流程对标 ISO 9001:2015。我们提供干涉仪面形图、分光光度计曲线和尺寸检测数据等检验报告。每批货物附带合格证书(CoC)。'
             },
             'warranty': {
                 en: 'All optical components come with a 12-month warranty against defects in materials and workmanship. Standard catalog items may be returned within 30 days in original packaging (15% restocking fee).',
@@ -132,8 +132,8 @@ var PhotonEdgeChatbot = (function() {
             ],
             result_en: 'Based on your requirements, I recommend the following products:',
             result_zh: '根据您的需求，我推荐以下产品：',
-            cta_en: 'Would you like me to send you the full specification sheet and sample pricing? Please leave your email and we\'ll contact you within 24 hours.',
-            cta_zh: '需要我为您发送完整参数表和样品报价吗？请留下您的邮箱，我们会在24小时内联系您。'
+            cta_en: 'Would you like me to send you the full specification sheet and sample pricing? Please leave your email and we\'ll contact you within 1 business day.',
+            cta_zh: '需要我为您发送完整参数表和样品报价吗？请留下您的邮箱，我们会在1个工作日内联系您。'
         },
 
         custom_consult: {
@@ -156,8 +156,8 @@ var PhotonEdgeChatbot = (function() {
             ],
             result_en: 'Thank you for providing your requirements. Our optical engineers will review your specifications and provide a detailed quote.',
             result_zh: '感谢您提供需求信息。我们的光学工程师将审核您的规格并提供详细报价。',
-            cta_en: 'Please leave your email and contact information, and our team will reach out within 24 hours.',
-            cta_zh: '请留下您的邮箱和联系方式，我们的团队会在24小时内与您联系。'
+            cta_en: 'Please leave your email and contact information, and our team will reach out within 1 business day.',
+            cta_zh: '请留下您的邮箱和联系方式，我们的团队会在1个工作日内与您联系。'
         },
 
         quote_delivery: {
@@ -214,12 +214,12 @@ var PhotonEdgeChatbot = (function() {
     /* ===== Safety Boundary Messages ===== */
     var safetyMessages = {
         complex_custom: {
-            en: 'This is a complex requirement that needs detailed review by our optical engineers. Please leave your contact information and we\'ll have a specialist get back to you within 24 hours.',
-            zh: '这是一个需要光学工程师详细评估的复杂需求。请留下您的联系方式，我们的专家会在24小时内回复您。'
+            en: 'This is a complex requirement that needs detailed review by our optical engineers. Please leave your contact information and we\'ll have a specialist get back to you within 1 business day.',
+            zh: '这是一个需要光学工程师详细评估的复杂需求。请留下您的联系方式，我们的专家会在1个工作日内回复您。'
         },
         specific_price: {
-            en: 'Pricing depends on specifications, coatings, and quantity. Please share your detailed requirements and we\'ll prepare a precise quote for you within 24 hours.',
-            zh: '价格取决于规格、镀膜和数量。请提供详细需求，我们将在24小时内为您准备精确报价。'
+            en: 'Pricing depends on specifications, coatings, and quantity. Please share your detailed requirements and we\'ll prepare a precise quote for you within 1 business day.',
+            zh: '价格取决于规格、镀膜和数量。请提供详细需求，我们将在1个工作日内为您准备精确报价。'
         },
         uncertain_param: {
             en: 'To recommend the right product, I\'d suggest consulting with our technical team. Please leave your contact details and an engineer will help you determine the optimal specifications.',
@@ -231,7 +231,7 @@ var PhotonEdgeChatbot = (function() {
     var leadForm = {
         en: {
             title: 'Let us get back to you',
-            subtitle: 'Leave your details and we\'ll respond within 24 hours',
+            subtitle: 'Leave your details and we\'ll respond within 1 business day',
             fields: {
                 name: { label: 'Your Name', placeholder: 'John Smith', required: true },
                 email: { label: 'Email Address', placeholder: 'john@company.com', required: true },
@@ -240,11 +240,11 @@ var PhotonEdgeChatbot = (function() {
                 requirement: { label: 'Requirements Summary', placeholder: 'Brief description of your needs...', required: false }
             },
             submit: 'Submit & Request a Quote',
-            success: 'Thank you! We\'ve received your information and will contact you within 24 hours.'
+            success: 'Thank you! We\'ve received your information and will contact you within 1 business day.'
         },
         zh: {
             title: '让我们与您取得联系',
-            subtitle: '请留下您的信息，我们将在24小时内回复',
+            subtitle: '请留下您的信息，我们将在1个工作日内回复',
             fields: {
                 name: { label: '您的姓名', placeholder: '张先生', required: true },
                 email: { label: '邮箱地址', placeholder: 'your@company.com', required: true },
@@ -253,7 +253,7 @@ var PhotonEdgeChatbot = (function() {
                 requirement: { label: '需求概述', placeholder: '简要描述您的需求...', required: false }
             },
             submit: '提交并获取报价',
-            success: '感谢！我们已收到您的信息，将在24小时内与您联系。'
+            success: '感谢！我们已收到您的信息，将在1个工作日内与您联系。'
         }
     };
 
