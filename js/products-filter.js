@@ -247,7 +247,11 @@
                 'Waveplates & Polarizers': 'Waveplate',
                 'Optical Beamsplitters': 'Beamsplitter',
                 'Optical Wave Plates': 'Waveplate',
-                'Optical Polarizers': 'Polarizer'
+                'Optical Polarizers': 'Polarizer',
+                'Prisms': 'Prism',
+                'Beamsplitters': 'Beamsplitter',
+                'Optomechanical Components': 'Optomechanical',
+                'Laser Protection': 'Optomechanical'
             };
             if (catMap[category]) {
                 document.getElementById('filter-component').value = catMap[category];

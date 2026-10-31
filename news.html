@@ -220,7 +220,7 @@
             <span class="quote-icon">&#9993;</span>
             <span data-i18n="navRFQ">Request a Quote</span></a>
     </div>
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/js/translations.js"></script>
+    <script src="/js/translations.js"></script>
     <script>
         var currentCategory = "all";
         document.addEventListener("DOMContentLoaded", function() {
@@ -261,13 +261,13 @@
                 var cn = lang === "zh" ? (a.category === "Company News" ? "公司新闻" : (a.category === "Technical Articles" ? "技术文章" : "行业资讯")) : a.category;
                 var t = (lang === "zh" && a.titleZh) ? a.titleZh : a.title;
                 var e = (lang === "zh" && a.excerptZh) ? a.excerptZh : a.excerpt;
-                html += "<div class="blog-card" style="cursor:pointer;" onclick="window.location.href='/news/'+a.slug+'/'">";
-                html += "<div class="blog-card-icon" style="height:140px;overflow:hidden;"><img src="" + a.image + "" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'"></div>";
-                html += "<div class="blog-card-body">";
-                html += "<div class="blog-card-meta"><span class="blog-card-category " + cc + "">" + cn + "</span><span class="blog-card-date">" + a.date + "</span></div>";
-                html += "<h3 class="blog-card-title">" + t + "</h3>";
-                html += "<p class="blog-card-excerpt">" + e + "</p>";
-                html += "</div></div>";
+                html += '<div class="blog-card" style="cursor:pointer;" onclick="window.location.href=\'/news/\'+a.slug+\'/\'">';
+                html += '<div class="blog-card-icon" style="height:140px;overflow:hidden;"><img src="' + a.image + '" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display=\'none\'"></div>';
+                html += '<div class="blog-card-body">';
+                html += '<div class="blog-card-meta"><span class="blog-card-category ' + cc + '">' + cn + '</span><span class="blog-card-date">' + a.date + '</span></div>';
+                html += '<h3 class="blog-card-title">' + t + '</h3>';
+                html += '<p class="blog-card-excerpt">' + e + '</p>';
+                html += '</div></div>';
             }
             grid.innerHTML = html;
         }
