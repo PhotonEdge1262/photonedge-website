@@ -250,10 +250,22 @@
 <section class="product-detail">
         <div class="container">
             <div class="product-detail-grid" id="productDetailGrid">
-                <h1 style="font-size:24px;color:#1e293b;margin-bottom:16px;">BK7 Plano-Convex Lenses</h1>
-                <div class="loading">
-                    <div class="loading-spinner"></div>
-                    <p data-i18n="loadingProduct">Loading product details...</p>
+                <div class="product-detail-info">
+                    <h1>Non-Polarizing Cube Beamsplitters</h1>
+                    <p class="product-detail-category"><span class="category-badge">Optical Beamsplitters</span></p>
+                    <div class="product-description">
+                        <p>Non-polarizing cube beamsplitters divide an incident beam into two paths with the same splitting ratio for both s- and p-polarization states, typically T(P or S) = 50 ± 5%. Two right-angle prisms are cemented along the hypotenuse with a dielectric coating at the internal interface.</p>
+                        <p>The cube format keeps the transmitted and reflected beams at a fixed 90° to each other and preserves the optical path length, which simplifies alignment in an interferometer or a two-detector arrangement. The trade-off is that a cemented cube introduces some absorption and is limited in the power it can handle.</p>
+                    </div>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Typical Applications</h3>
+                    <ul style="margin:0 0 4px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Interferometry and wavefront sensing</li><li>Imaging systems with unpolarized sources</li><li>Balanced detection and reference channels</li><li>Compact beam routing where 90° geometry is required</li></ul>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Available Options</h3>
+                    <ul style="margin:0 0 20px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Split ratios other than 50/50</li><li>Wavelength-band-specific coatings</li><li>Cube sizes from 5 mm to 50 mm</li><li>AR coating on entrance and exit faces</li></ul>
+                    <p style="color:#64748b;font-size:14px;line-height:1.8;margin-bottom:20px;">Detailed specifications, part numbers and inspection documentation are provided with the quotation. Send your requirements or drawing for an engineering review.</p>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="/contact.html" class="btn" style="background:#2563eb;color:white;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;">Request a Quote</a>
+                        <a href="/contact.html" class="btn" style="background:#f1f5f9;color:#1e293b;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid #e2e8f0;">Upload Drawing</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -570,11 +582,11 @@
         <div class="whatsapp-tooltip" data-i18n="whatsappTooltip">Chat with us</div>
     </a>
 
-    <script src="/js/translations.js"></script>
-    <script src="/js/products-data.js"></script>
-    <script src="/js/product-enhanced-render.js"></script>
-    <script src="/js/compare.js"></script>
-    <script src="/js/search.js"></script>
+    <script defer src="/js/translations.js"></script>
+    <script defer src="/js/products-data.js"></script>
+    <script defer src="/js/product-enhanced-render.js"></script>
+    <script defer src="/js/compare.js"></script>
+    <script defer src="/js/search.js"></script>
     <script>
         var currentProduct = null;
         
@@ -675,8 +687,15 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
             }
+
             
             if (!currentProduct) {
+                // Static product content is already in the DOM - keep it and skip the not-found state
+                var _staticGrid = document.getElementById('productDetailGrid');
+                if (_staticGrid && _staticGrid.querySelector('.product-detail-info')) {
+                    if (typeof updatePageTranslations === 'function') updatePageTranslations();
+                    return;
+                }
                 // Product not found
                 document.getElementById('productDetailGrid').innerHTML = 
                     '<div class="no-products" style="grid-column: 1/-1;">' +
@@ -1447,7 +1466,7 @@ function toggleMobileMenu() {
 
     </script>
 
-    <script src="/js/chatbot.js"></script>
+    <script defer src="/js/chatbot.js"></script>
 <script>
 var v165p = document.getElementById('v165-price'); if(v165p) v165p.textContent = '$20 – $350+ / pc';
 </script>

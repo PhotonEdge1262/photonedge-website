@@ -265,10 +265,22 @@
 <section class="product-detail">
         <div class="container">
             <div class="product-detail-grid" id="productDetailGrid">
-                <h1 style="font-size:24px;color:#1e293b;margin-bottom:16px;">Achromatic Doublet Lenses</h1>
-                <div class="loading">
-                    <div class="loading-spinner"></div>
-                    <p data-i18n="loadingProduct">Loading product details...</p>
+                <div class="product-detail-info">
+                    <h1>3-Claw Concentric Mirror Frame</h1>
+                    <p class="product-detail-category"><span class="category-badge">Optomechanical Components</span></p>
+                    <div class="product-description">
+                        <p>A three-claw concentric mount holds a mirror or lens on a defined optical axis. The three-point contact geometry self-centers the optic while leaving the aperture largely unobstructed, so the mount can be placed close to a beam path without vignetting.</p>
+                        <p>The claw arms are independently adjustable, which allows tilt and centration to be trimmed after the optic is seated. This makes the frame useful wherever a mirror has to be brought into alignment with a reference axis and then locked without re-clamping the substrate.</p>
+                    </div>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Typical Applications</h3>
+                    <ul style="margin:0 0 4px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Interferometer and autocollimator set-ups</li><li>Laser cavity mirror alignment</li><li>Beam delivery assemblies</li><li>Optical breadboard prototyping</li></ul>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Available Options</h3>
+                    <ul style="margin:0 0 20px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Metric or imperial mounting threads</li><li>Anodized aluminium body</li><li>Custom clear aperture and substrate thickness</li><li>Static or kinematic adjustment</li></ul>
+                    <p style="color:#64748b;font-size:14px;line-height:1.8;margin-bottom:20px;">Detailed specifications, part numbers and inspection documentation are provided with the quotation. Send your requirements or drawing for an engineering review.</p>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="/contact.html" class="btn" style="background:#2563eb;color:white;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;">Request a Quote</a>
+                        <a href="/contact.html" class="btn" style="background:#f1f5f9;color:#1e293b;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid #e2e8f0;">Upload Drawing</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -469,11 +481,11 @@
         </svg>
         <div class="whatsapp-tooltip" data-i18n="whatsappTooltip">Chat with us</div></a>
 
-    <script src="/js/translations.js"></script>
-    <script src="/js/products-data.js"></script>
-    <script src="/js/product-enhanced-render.js"></script>
-    <script src="/js/compare.js"></script>
-    <script src="/js/search.js"></script>
+    <script defer src="/js/translations.js"></script>
+    <script defer src="/js/products-data.js"></script>
+    <script defer src="/js/product-enhanced-render.js"></script>
+    <script defer src="/js/compare.js"></script>
+    <script defer src="/js/search.js"></script>
     <script>
         var currentProduct = null;
         
@@ -574,8 +586,15 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
             }
+
             
             if (!currentProduct) {
+                // Static product content is already in the DOM - keep it and skip the not-found state
+                var _staticGrid = document.getElementById('productDetailGrid');
+                if (_staticGrid && _staticGrid.querySelector('.product-detail-info')) {
+                    if (typeof updatePageTranslations === 'function') updatePageTranslations();
+                    return;
+                }
                 // Product not found
                 document.getElementById('productDetailGrid').innerHTML = 
                     '<div class="no-products" style="grid-column: 1/-1;">' +
@@ -1357,7 +1376,7 @@ function toggleMobileMenu() {
 
     </script>
 
-    <script src="/js/chatbot.js"></script>
+    <script defer src="/js/chatbot.js"></script>
     
 <div style="margin-top:24px;padding:16px;background:#f8fafc;border-radius:8px;">
 <h4 style="font-size:14px;font-weight:600;color:#1e293b;margin-bottom:8px;" data-i18n="v163RelatedApps">Related Applications</h4>

@@ -250,10 +250,22 @@
 <section class="product-detail">
         <div class="container">
             <div class="product-detail-grid" id="productDetailGrid">
-                <h1 style="font-size:24px;color:#1e293b;margin-bottom:16px;">Nd:YAG Output Couplers</h1>
-                <div class="loading">
-                    <div class="loading-spinner"></div>
-                    <p data-i18n="loadingProduct">Loading product details...</p>
+                <div class="product-detail-info">
+                    <h1>Nd:YAG Output Couplers</h1>
+                    <p class="product-detail-category"><span class="category-badge">Optical Mirrors</span></p>
+                    <div class="product-description">
+                        <p>Nd:YAG output couplers are partially reflecting mirrors that form the output end of a 1064 nm laser cavity. The coating reflects a defined fraction of the circulating power back into the gain medium and transmits the remainder as the output beam.</p>
+                        <p>Reflectivity is the parameter that sets the cavity's operating point: too low and the threshold rises, too high and the intracavity power builds beyond what the coating can survive. Couplers are therefore specified by reflectivity at 1064 nm together with the damage threshold of the coating.</p>
+                    </div>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Typical Applications</h3>
+                    <ul style="margin:0 0 4px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Nd:YAG laser cavities</li><li>1064 nm laser systems</li><li>Harmonic generation and Q-switched set-ups</li><li>Custom resonator designs</li></ul>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Available Options</h3>
+                    <ul style="margin:0 0 20px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Reflectivity from 30% to 90% at 1064 nm</li><li>Fused silica or BK7 substrate</li><li>Plano or wedged configuration</li><li>High-damage-threshold coating options</li></ul>
+                    <p style="color:#64748b;font-size:14px;line-height:1.8;margin-bottom:20px;">Detailed specifications, part numbers and inspection documentation are provided with the quotation. Send your requirements or drawing for an engineering review.</p>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="/contact.html" class="btn" style="background:#2563eb;color:white;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;">Request a Quote</a>
+                        <a href="/contact.html" class="btn" style="background:#f1f5f9;color:#1e293b;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid #e2e8f0;">Upload Drawing</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -565,11 +577,11 @@
         <div class="whatsapp-tooltip" data-i18n="whatsappTooltip">Chat with us</div>
     </a>
 
-    <script src="/js/translations.js"></script>
-    <script src="/js/products-data.js"></script>
-    <script src="/js/product-enhanced-render.js"></script>
-    <script src="/js/compare.js"></script>
-    <script src="/js/search.js"></script>
+    <script defer src="/js/translations.js"></script>
+    <script defer src="/js/products-data.js"></script>
+    <script defer src="/js/product-enhanced-render.js"></script>
+    <script defer src="/js/compare.js"></script>
+    <script defer src="/js/search.js"></script>
     <script>
         var currentProduct = null;
         
@@ -670,8 +682,15 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
             }
+
             
             if (!currentProduct) {
+                // Static product content is already in the DOM - keep it and skip the not-found state
+                var _staticGrid = document.getElementById('productDetailGrid');
+                if (_staticGrid && _staticGrid.querySelector('.product-detail-info')) {
+                    if (typeof updatePageTranslations === 'function') updatePageTranslations();
+                    return;
+                }
                 // Product not found
                 document.getElementById('productDetailGrid').innerHTML = 
                     '<div class="no-products" style="grid-column: 1/-1;">' +
@@ -1442,7 +1461,7 @@ function toggleMobileMenu() {
 
     </script>
 
-    <script src="/js/chatbot.js"></script>
+    <script defer src="/js/chatbot.js"></script>
 <script>
 var v165p = document.getElementById('v165-price'); if(v165p) v165p.textContent = '$10 – $300+ / pc';
 </script>

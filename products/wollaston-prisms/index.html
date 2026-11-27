@@ -250,10 +250,22 @@
 <section class="product-detail">
         <div class="container">
             <div class="product-detail-grid" id="productDetailGrid">
-                <h1 style="font-size:24px;color:#1e293b;margin-bottom:16px;">Wollaston Prisms</h1>
-                <div class="loading">
-                    <div class="loading-spinner"></div>
-                    <p data-i18n="loadingProduct">Loading product details...</p>
+                <div class="product-detail-info">
+                    <h1>Wollaston Prisms</h1>
+                    <p class="product-detail-category"><span class="category-badge">Optical Prisms</span></p>
+                    <div class="product-description">
+                        <p>Wollaston prisms split incident light into two orthogonally polarized beams with a separation angle of approximately 19°. Two birefringent wedges are cemented with their optic axes crossed, so the split angle depends on the wedge angle and the birefringence of the material.</p>
+                        <p>Unlike a polarizing beamsplitter, a Wollaston prism produces two beams that both emerge through the exit face and diverge symmetrically about the input direction. That geometry makes it the standard element for measuring polarization state and for interferometric path-difference splitting.</p>
+                    </div>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Typical Applications</h3>
+                    <ul style="margin:0 0 4px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Polarization analysis and ellipsometry</li><li>Shearing interferometry</li><li>Dual-beam interferometers</li><li>Polarization-sensitive metrology</li></ul>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Available Options</h3>
+                    <ul style="margin:0 0 20px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Separation angle to specification</li><li>Crystal material selected for the wavelength band</li><li>AR coating on entrance and exit faces</li><li>Mounted or unmounted delivery</li></ul>
+                    <p style="color:#64748b;font-size:14px;line-height:1.8;margin-bottom:20px;">Detailed specifications, part numbers and inspection documentation are provided with the quotation. Send your requirements or drawing for an engineering review.</p>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="/contact.html" class="btn" style="background:#2563eb;color:white;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;">Request a Quote</a>
+                        <a href="/contact.html" class="btn" style="background:#f1f5f9;color:#1e293b;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid #e2e8f0;">Upload Drawing</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -565,11 +577,11 @@
         <div class="whatsapp-tooltip" data-i18n="whatsappTooltip">Chat with us</div>
     </a>
 
-    <script src="/js/translations.js"></script>
-    <script src="/js/products-data.js"></script>
-    <script src="/js/product-enhanced-render.js"></script>
-    <script src="/js/compare.js"></script>
-    <script src="/js/search.js"></script>
+    <script defer src="/js/translations.js"></script>
+    <script defer src="/js/products-data.js"></script>
+    <script defer src="/js/product-enhanced-render.js"></script>
+    <script defer src="/js/compare.js"></script>
+    <script defer src="/js/search.js"></script>
     <script>
         var currentProduct = null;
         
@@ -670,8 +682,15 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
             }
+
             
             if (!currentProduct) {
+                // Static product content is already in the DOM - keep it and skip the not-found state
+                var _staticGrid = document.getElementById('productDetailGrid');
+                if (_staticGrid && _staticGrid.querySelector('.product-detail-info')) {
+                    if (typeof updatePageTranslations === 'function') updatePageTranslations();
+                    return;
+                }
                 // Product not found
                 document.getElementById('productDetailGrid').innerHTML = 
                     '<div class="no-products" style="grid-column: 1/-1;">' +
@@ -1442,7 +1461,7 @@ function toggleMobileMenu() {
 
     </script>
 
-    <script src="/js/chatbot.js"></script>
+    <script defer src="/js/chatbot.js"></script>
 <script>
 var v165p = document.getElementById('v165-price'); if(v165p) v165p.textContent = '$12 – $200+ / pc';
 </script>

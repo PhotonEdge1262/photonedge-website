@@ -8288,7 +8288,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $45 - $290",
     "priceNoteZh": "参考价：¥315 - ¥2030",
-    "slug": "laser-line-filters",
+    "slug": "narrow-band-interference-filters",
     "partNumbers": [
       {
         "partNumber": "LONF193-25.4",
@@ -9110,7 +9110,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $40 - $170",
     "priceNoteZh": "参考价：¥280 - ¥1190",
-    "slug": "ir-bandpass-filters",
+    "slug": "uv-bandpass-filters",
     "partNumbers": [
       {
         "partNumber": "ZWB1-25.4",
@@ -10944,7 +10944,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $15 - $110",
     "priceNoteZh": "参考价：¥105 - ¥770",
-    "slug": "glan-type-polarizers",
+    "slug": "visible-linear-polarizers",
     "partNumbers": [
       {
         "partNumber": "LOLP12.7",
@@ -11007,7 +11007,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $20 - $130",
     "priceNoteZh": "参考价：¥140 - ¥910",
-    "slug": "ir-polarizers",
+    "slug": "visible-circular-polarizers",
     "partNumbers": [
       {
         "partNumber": "LOCP12.7",
@@ -11858,7 +11858,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $28 - $55",
     "priceNoteZh": "参考价：¥196 - ¥385",
-    "slug": "concentric-mirror-frame",
+    "slug": "rotating-waveplate-mount",
     "partNumbers": [
       {
         "partNumber": "HDG-RWM-25.4",

@@ -265,10 +265,22 @@
 <section class="product-detail">
         <div class="container">
             <div class="product-detail-grid" id="productDetailGrid">
-                <h1 style="font-size:24px;color:#1e293b;margin-bottom:16px;">IR Transmission Visible Absorption Filters</h1>
-                <div class="loading">
-                    <div class="loading-spinner"></div>
-                    <p data-i18n="loadingProduct">Loading product details...</p>
+                <div class="product-detail-info">
+                    <h1>IR Transmission Filters</h1>
+                    <p class="product-detail-category"><span class="category-badge">Optical Filters</span></p>
+                    <div class="product-description">
+                        <p>IR transmission filters pass infrared radiation while absorbing visible wavelengths. They are made from infrared-transmitting glass types that are opaque through most of the visible band, which makes them a simple and durable way to isolate an IR channel without a thin-film stack.</p>
+                        <p>Because the blocking mechanism is absorption rather than interference, the filters are comparatively insensitive to angle of incidence and hold their rejection across a wide field. They are commonly specified where cost and robustness matter more than a sharp spectral edge.</p>
+                    </div>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Typical Applications</h3>
+                    <ul style="margin:0 0 4px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Infrared imaging and night-vision systems</li><li>Thermal sensing and IR detection</li><li>Spectral separation in dual-band instruments</li><li>IR illumination filtering</li></ul>
+                    <h3 style="font-size:18px;font-weight:700;color:#1e293b;margin:24px 0 10px;">Available Options</h3>
+                    <ul style="margin:0 0 20px 20px;color:#475569;line-height:1.9;font-size:15px;"><li>Round or square formats</li><li>Custom thickness and diameter</li><li>AR coating for a specific IR band</li><li>Mounted or unmounted delivery</li></ul>
+                    <p style="color:#64748b;font-size:14px;line-height:1.8;margin-bottom:20px;">Detailed specifications, part numbers and inspection documentation are provided with the quotation. Send your requirements or drawing for an engineering review.</p>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="/contact.html" class="btn" style="background:#2563eb;color:white;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;">Request a Quote</a>
+                        <a href="/contact.html" class="btn" style="background:#f1f5f9;color:#1e293b;padding:13px 30px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid #e2e8f0;">Upload Drawing</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -498,11 +510,11 @@
         </svg>
         <div class="whatsapp-tooltip" data-i18n="whatsappTooltip">Chat with us</div></a>
 
-    <script src="/js/translations.js"></script>
-    <script src="/js/products-data.js"></script>
-    <script src="/js/product-enhanced-render.js"></script>
-    <script src="/js/compare.js"></script>
-    <script src="/js/search.js"></script>
+    <script defer src="/js/translations.js"></script>
+    <script defer src="/js/products-data.js"></script>
+    <script defer src="/js/product-enhanced-render.js"></script>
+    <script defer src="/js/compare.js"></script>
+    <script defer src="/js/search.js"></script>
     <script>
         var currentProduct = null;
         
@@ -603,8 +615,15 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
             }
+
             
             if (!currentProduct) {
+                // Static product content is already in the DOM - keep it and skip the not-found state
+                var _staticGrid = document.getElementById('productDetailGrid');
+                if (_staticGrid && _staticGrid.querySelector('.product-detail-info')) {
+                    if (typeof updatePageTranslations === 'function') updatePageTranslations();
+                    return;
+                }
                 // Product not found
                 document.getElementById('productDetailGrid').innerHTML = 
                     '<div class="no-products" style="grid-column: 1/-1;">' +
@@ -1387,7 +1406,7 @@ function toggleMobileMenu() {
 
     </script>
 
-    <script src="/js/chatbot.js"></script>
+    <script defer src="/js/chatbot.js"></script>
     
 <div style="margin-top:24px;padding:16px;background:#f8fafc;border-radius:8px;">
 <h4 style="font-size:14px;font-weight:600;color:#1e293b;margin-bottom:8px;" data-i18n="v163RelatedApps">Related Applications</h4>
