@@ -2406,7 +2406,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $38 - $125",
     "priceNoteZh": "参考价：¥266 - ¥875",
-    "slug": "fused-silica-laser-lenses",
+    "slug": "uv-fused-silica-bi-convex",
     "partNumbers": [
       {
         "partNumber": "LOBCXF5-10",
@@ -4588,7 +4588,7 @@ var PRODUCTS = [
     "categoryZh": "光学透镜",
     "description": "C-lenses are mainly used for fiber optic beam collimation, isolation, conversion, and other laser applications. Compared to other lenses, C-lenses offer lower cost, lower insertion loss at long working distances, and wider working range.",
     "descriptionZh": "C透镜主要用于光纤的光束准直，隔离，转换，以及其他激光应用，相较于其他的透镜，C透镜的价格比较低，在长工作距离有较低的插入损失，比较宽的工作范围等优势。",
-    "image": "images/products/optical-lenses/bk7-c-lenses.png",
+    "image": "images/products/optical-lenses/bk7-c-lenses.jpg",
     "parameters": {
       "material": "K9(BK7)",
       "diameterTolerance": "±0.15mm",
@@ -6213,7 +6213,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $35 - $200",
     "priceNoteZh": "参考价：¥245 - ¥1400",
-    "slug": "custom-optical-windows",
+    "slug": "sapphire-windows",
     "partNumbers": [
       {
         "partNumber": "LOWS10-3",
@@ -7478,7 +7478,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $15 - $72",
     "priceNoteZh": "参考价：¥105 - ¥504",
-    "slug": "enhanced-aluminum-mirrors",
+    "slug": "protected-aluminum-mirrors",
     "partNumbers": [
       {
         "partNumber": "LOALM12.7-3",
@@ -7647,7 +7647,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $25 - $150",
     "priceNoteZh": "参考价：¥175 - ¥1050",
-    "slug": "dielectric-mirrors",
+    "slug": "protected-gold-mirrors",
     "partNumbers": [
       {
         "partNumber": "LOAUM12.7-3",
@@ -7947,7 +7947,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $45 - $160",
     "priceNoteZh": "参考价：¥315 - ¥1120",
-    "slug": "dispersing-prisms",
+    "slug": "penta-prisms",
     "partNumbers": [
       {
         "partNumber": "LOPR7-6",
@@ -8194,7 +8194,7 @@ var PRODUCTS = [
     "categoryZh": "光学棱镜",
     "description": "Equilateral dispersing prisms separate white light into its component colors through dispersion. 60° angles with precise tolerance. Custom coating designs available. Equilateral dispersing prisms separate white light into its component wavelengths through angular dispersion, making them essential for spectrometers, wavelength-selective lasers, and multi-spectral imaging systems. The 60-degree apex angle provides significant angular separation between wavelengths, enabling both coarse wavelength selection and fine spectral analysis. These prisms are widely used in pulse compression setups for ultrafast laser systems and in wavelength division multiplexing for telecommunications. PhotonEdge equilateral prisms are fabricated from BK7, UV fused silica, CaF2, and ZnSe substrates to cover wavelengths from 185nm to 14um. Size options range from 10mm to 50mm with angular tolerance of 1 arc minute and surface quality of 20-10. Brewster-angle prisms are available as a special order for applications requiring minimal reflection loss for p-polarized light at the prism surfaces. All prisms undergo interferometric surface inspection and angular verification before shipment.",
     "descriptionZh": "等边色散棱镜通过色散将白光分解成组成颜色。60°角，公差精确。支持定制镀膜。 等边色散棱镜通过角色散将白光分离为组成波长，是光谱仪、波长选择性激光器和多光谱成像系统的核心元件。60度顶角提供显著的波长角度分离，可实现粗选波长和精细光谱分析。广泛用于超快激光系统的脉冲压缩装置和电信波分复用。提供BK7、UV熔融石英、CaF2和ZnSe基底，覆盖185nm至14μm波长。尺寸10mm至50mm，角度公差1角分，面型20-10。 布儒斯特角棱镜可作为特殊订单提供，适用于棱镜表面对p偏振光反射损失最小的应用。 所有棱镜发货前进行干涉面型检测和角度验证。",
-    "image": "images/products/optical-prisms/equilateral-dispersing-prisms.png",
+    "image": "images/products/optical-prisms/equilateral-dispersing-prisms.jpg",
     "parameters": {
       "material": "H-K9L(BK7)",
       "angleTolerance": "±10 arcsec",
@@ -8235,7 +8235,7 @@ var PRODUCTS = [
         "dimensionH": "38.10mm"
       }
     ],
-    "diagram": "images/diagrams/ltoptic-equilateral-dispersing-prisms.png",
+    "diagram": "images/diagrams/ltoptic-equilateral-dispersing-prisms.jpg",
     "category31": "Optical Prisms",
     "componentType": "Prism",
     "material": [
@@ -9716,7 +9716,7 @@ var PRODUCTS = [
     "priceUnit": "USD",
     "priceNote": "Reference: $30 - $150",
     "priceNoteZh": "参考价：¥210 - ¥1050",
-    "slug": "achromatic-waveplates",
+    "slug": "multiple-order-waveplates",
     "partNumbers": [
       {
         "partNumber": "LOWPM-10H-400",
@@ -12343,7 +12343,7 @@ var PRODUCTS = [
     "categoryZh": "光学透镜",
     "description": "C-mount machine vision lenses are complete optical assemblies designed for industrial imaging and machine vision applications. Featuring a standard C-mount thread (1\"-32 TPI) for compatibility with C-mount and CS-mount cameras. Multi-element glass lens design provides high resolution, low distortion, and excellent image quality across the entire field of view. Focal lengths range from 4.5mm wide-angle to 50mm telephoto, supporting megapixel-level imaging. These lenses are ideal for automated inspection, quality control, precision measurement, and semiconductor manufacturing. reliable mechanical design suitable for industrial environments. Manual focus and iris adjustment available on most models.",
     "descriptionZh": "C接口工业镜头专为机器视觉和工业成像应用设计，采用标准C-Mount螺纹（1\"-32 TPI），兼容C接口和CS接口相机。多片玻璃透镜组设计，高分辨率、低畸变，全视场内成像质量优异。焦距从4.5mm广角到50mm长焦多种规格，支持百万像素级成像。适用于自动化检测、质量控制、精密测量和半导体制造等领域。坚固的机械结构适应工业环境，多数型号支持手动调焦和光圈调节。",
-    "image": "images/products/optical-lenses/bk7-c-lenses.png",
+    "image": "images/products/optical-lenses/bk7-c-lenses.jpg",
     "parameters": {
       "mountType": "C-Mount (1\"-32 TPI)",
       "focalLengthRange": "4.5-50 mm",
